@@ -1,11 +1,11 @@
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/Syed-Irtiza89/Syed-Irtiza89/master/assets/banner.svg?v=3" alt="Syed Irtiza — Founder & Lead Developer at Softenix Solution" width="100%" />
+<img src="./assets/hero-banner.svg" alt="Syed Irtiza — Founder & Lead Developer at Softenix Solution" width="100%" />
 
 <br /><br />
 
 <a href="https://github.com/Syed-Irtiza89">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3000&pause=1000&color=14B8A6&center=true&vCenter=true&width=720&lines=Full+Stack+Developer+%26+Systems+Architect;Founder+%26+Lead+Developer+%40+Softenix+Solution;Building+B2B+SaaS%2C+Secure+APIs+%26+Web3+Products;Rust+%C2%B7+.NET+Core+%C2%B7+React+%C2%B7+TypeScript+%C2%B7+Solidity" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=18&duration=3000&pause=1000&color=14B8A6&center=true&vCenter=true&width=780&lines=Full+Stack+Developer+%26+Systems+Architect;Founder+%26+Lead+Developer+%40+Softenix+Solution;Building+B2B+SaaS%2C+Secure+APIs+%26+Web3+Products;Rust+%C2%B7+.NET+Core+%C2%B7+React+%C2%B7+TypeScript+%C2%B7+Solidity" alt="Typing SVG" />
 </a>
 
 <br />
