@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./assets/banner.svg" alt="Syed Irtiza — Founder & Lead Developer at Softenix Solution" width="100%" />
+<img src="https://raw.githubusercontent.com/Syed-Irtiza89/Syed-Irtiza89/master/assets/banner.svg?v=3" alt="Syed Irtiza — Founder & Lead Developer at Softenix Solution" width="100%" />
 
 <br /><br />
 
@@ -13,7 +13,7 @@
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/irtiza-rizvi-b6220a380)
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Syed-Irtiza89)
 [![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:abbasirtiza122@gmail.com)
-<img src="https://komarev.com/ghpvc/?username=Syed-Irtiza89&label=Profile%20Views&color=0f766e&style=for-the-badge" alt="Profile views" />
+<img src="https://komarev.com/ghpvc/?username=Syed-Irtiza89&base=2366&label=Profile%20Views&color=0f766e&style=for-the-badge" alt="Profile views" />
 
 </div>
 
