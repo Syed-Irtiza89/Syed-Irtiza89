@@ -20,7 +20,7 @@
   <circle cx="1050" cy="50" r="140" fill="#06B6D4" opacity="0.08"/>
   <circle cx="150" cy="220" r="110" fill="#14B8A6" opacity="0.08"/>
 
-  <rect x="72" y="48" width="256" height="28" rx="14" fill="#0F2937" stroke="#14B8A6" stroke-opacity="0.5" stroke-width="1"/>
+  <rect x="72" y="48" width="284" height="28" rx="14" fill="#0F2937" stroke="#14B8A6" stroke-opacity="0.5" stroke-width="1"/>
   <circle cx="90" cy="62" r="4" fill="#14B8A6"/>
   <text x="104" y="66" fill="#5EEAD4" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="12" font-weight="600" letter-spacing="0.8">AVAILABLE FOR COLLABORATION</text>
 
